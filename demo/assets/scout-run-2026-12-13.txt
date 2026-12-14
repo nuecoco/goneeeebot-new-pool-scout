@@ -1,0 +1,150 @@
+$ python3 scout.py
+Discovery: pool Solana baru <= 24 jam (sort=pool_created_at_desc, reserve_in_usd_min=1000)
+Kandidat di-enrich: 20
+Lolos filter keras: 4
+
+🔍 Heartbeat Cat ($BEATCAT)
+⭐ Skor: 28/100
+💧 Likuiditas: $3,776  •  📊 Vol 24j: $2,221
+🕐 Pool dibuat: 2026-12-13T16:43:14Z (0.0 jam lalu)
+📈 Perubahan harga 24j: 156.06% (dilaporkan apa adanya)
+🔄 Trade 24j (CoinGecko, 27 trade terakhir): 24 beli / 3 jual
+
+✅ Alasan:
+  • Kepercayaan (GT score): 7/15 — gt_score = 21.8182 (breakdown: pool=28.571, transaction=0.0, creation=0.0, info=60.0, holders=31.25)
+  • Likuiditas: 5/25 — reserve_in_usd = $3,776
+  • Developer holding: 5/5 — developer_holding_percentage = 0.7%
+  • Volume 24j: 4/20 — volume_usd.h24 = $2,221
+  • Aktivitas: 4/20 — transactions.h24.buyers = 13, transactions.h24.buys = 22
+
+⚠️ Risiko tercatat:
+  • is_honeypot = unknown (status honeypot belum terverifikasi)
+  • Konsentrasi holder: holders.distribution_percentage tidak tersedia (data holder Beta CoinGecko, belum ada untuk token ini)
+
+🔗 https://www.geckoterminal.com/solana/pools/Dor8snBWhr5H6eVu2xb6dR3MrNQXrdMG5VtQnprDD1HR
+Data by CoinGecko API
+Bukan financial advice — DYOR.
+
+------------------------------------------------------------
+
+🔍 ETCHPERP ($ETCHPERP)
+⭐ Skor: 25/100
+💧 Likuiditas: $3,074  •  📊 Vol 24j: $1,748
+🕐 Pool dibuat: 2026-12-13T16:43:37Z (0.0 jam lalu)
+📈 Perubahan harga 24j: 88.2% (dilaporkan apa adanya)
+🔄 Trade 24j (CoinGecko, 52 trade terakhir): 34 beli / 18 jual
+
+✅ Alasan:
+  • Kepercayaan (GT score): 7/15 — gt_score = 21.8182 (breakdown: pool=28.571, transaction=0.0, creation=0.0, info=60.0, holders=31.25)
+  • Likuiditas: 5/25 — reserve_in_usd = $3,074
+  • Developer holding: 5/5 — developer_holding_percentage = 0%
+  • Volume 24j: 4/20 — volume_usd.h24 = $1,748
+  • Aktivitas: 4/20 — transactions.h24.buyers = 24, transactions.h24.buys = 24
+
+⚠️ Risiko tercatat:
+  • is_honeypot = unknown (status honeypot belum terverifikasi)
+  • Konsentrasi holder: holders.distribution_percentage tidak tersedia (data holder Beta CoinGecko, belum ada untuk token ini)
+
+🔗 https://www.geckoterminal.com/solana/pools/BvhDFbVZAAwkn6yMaUmzk9Q2JDpXwjn2eAqMhyvvstbj
+Data by CoinGecko API
+Bukan financial advice — DYOR.
+
+------------------------------------------------------------
+
+🔍 Koresetin ($Koresin)
+⭐ Skor: 13/100
+💧 Likuiditas: $2,879  •  📊 Vol 24j: $11
+🕐 Pool dibuat: 2026-12-13T16:43:51Z (0.0 jam lalu)
+📈 Perubahan harga 24j: 20.16% (dilaporkan apa adanya)
+🔄 Trade 24j (CoinGecko, 6 trade terakhir): 5 beli / 1 jual
+
+✅ Alasan:
+  • Likuiditas: 5/25 — reserve_in_usd = $2,879
+  • Developer holding: 5/5 — developer_holding_percentage = 0%
+  • Kepercayaan (GT score): 3/15 — gt_score = 19.7403 (breakdown: pool=28.571, transaction=0.0, creation=0.0, info=20.0, holders=31.25)
+  • Volume 24j: 0/20 — volume_usd.h24 = $11
+  • Aktivitas: 0/20 — transactions.h24.buyers = 1, transactions.h24.buys = 3
+
+⚠️ Risiko tercatat:
+  • is_honeypot = unknown (status honeypot belum terverifikasi)
+  • Volume 24j: volume_usd.h24 = $11
+
+🔗 https://www.geckoterminal.com/solana/pools/38gpqWVdYsBEC74Gt6VrMHzpRfPxdWwaU44RdUBnYqmE
+Data by CoinGecko API
+Bukan financial advice — DYOR.
+
+------------------------------------------------------------
+
+🔍 V-BAT ($V-BAT)
+⭐ Skor: 13/100
+💧 Likuiditas: $4,072  •  📊 Vol 24j: $214
+🕐 Pool dibuat: 2026-12-13T16:43:34Z (0.0 jam lalu)
+📈 Perubahan harga 24j: 332.98% (dilaporkan apa adanya)
+🔄 Trade 24j (CoinGecko, 38 trade terakhir): 24 beli / 14 jual
+
+✅ Alasan:
+  • Likuiditas: 5/25 — reserve_in_usd = $4,072
+  • Developer holding: 5/5 — developer_holding_percentage = 0%
+  • Kepercayaan (GT score): 3/15 — gt_score = 19.7403 (breakdown: pool=28.571, transaction=0.0, creation=0.0, info=20.0, holders=31.25)
+  • Volume 24j: 0/20 — volume_usd.h24 = $214
+  • Aktivitas: 0/20 — transactions.h24.buyers = 5, transactions.h24.buys = 24
+
+⚠️ Risiko tercatat:
+  • is_honeypot = unknown (status honeypot belum terverifikasi)
+  • Volume 24j: volume_usd.h24 = $214
+
+🔗 https://www.geckoterminal.com/solana/pools/68F4MAGDyZJR6m7f6xuRz8rT9b61JBgd37a1xSxg6k36
+Data by CoinGecko API
+Bukan financial advice — DYOR.
+
+------------------------------------------------------------
+
+❌ Metanoia ($METANOIA) — GUGUR:
+   • likuiditas rendah: reserve_in_usd = $1,812 < ambang $2,500
+
+❌ Sidepool ($Sidepool) — GUGUR:
+   • likuiditas rendah: reserve_in_usd = $1,376 < ambang $2,500
+
+❌ Boorth ($BOORTH) — GUGUR:
+   • likuiditas rendah: reserve_in_usd = $1,628 < ambang $2,500
+
+❌ [invalid] ($[invalid]) — GUGUR:
+   • likuiditas rendah: reserve_in_usd = $1,721 < ambang $2,500
+
+❌ Meatball the Raccoon ($Meatball) — GUGUR:
+   • likuiditas rendah: reserve_in_usd = $1,355 < ambang $2,500
+   • is_nsfw = true (Token Info)
+
+❌ Miss Lebanon 2026 ($ML2026) — GUGUR:
+   • likuiditas rendah: reserve_in_usd = $1,506 < ambang $2,500
+
+❌ Farndon ($FARNDON) — GUGUR:
+   • likuiditas rendah: reserve_in_usd = $1,275 < ambang $2,500
+
+❌ DAREKATO ($DAREKATO) — GUGUR:
+   • likuiditas rendah: reserve_in_usd = $1,295 < ambang $2,500
+
+❌ Swine Flu ($H1N1) — GUGUR:
+   • likuiditas rendah: reserve_in_usd = $1,394 < ambang $2,500
+
+❌ QuantumZorix Token ($$QZRXT) — GUGUR:
+   • likuiditas rendah: reserve_in_usd = $1,446 < ambang $2,500
+
+❌ لكمة ($لكمة) — GUGUR:
+   • likuiditas rendah: reserve_in_usd = $1,325 < ambang $2,500
+
+❌ 馬 ($uma) — GUGUR:
+   • likuiditas rendah: reserve_in_usd = $1,970 < ambang $2,500
+
+❌ purple wolf ($purpwolf) — GUGUR:
+   • likuiditas rendah: reserve_in_usd = $1,260 < ambang $2,500
+
+❌ fat cat ($LaMisery) — GUGUR:
+   • likuiditas rendah: reserve_in_usd = $1,151 < ambang $2,500
+
+❌ HDG ($HDG) — GUGUR:
+   • likuiditas rendah: reserve_in_usd = $2,204 < ambang $2,500
+
+❌ made 🇺🇸 ($made🇺🇸) — GUGUR:
+   • likuiditas rendah: reserve_in_usd = $1,497 < ambang $2,500
+
