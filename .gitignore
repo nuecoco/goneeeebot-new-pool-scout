@@ -1,0 +1,13 @@
+# Secrets — never commit (leaking the CoinGecko Analyst key = disqualification)
+.env
+
+# Runtime state and logs
+scout_state.json
+*.log
+
+# Python artifacts
+__pycache__/
+*.pyc
+
+# Local sample data
+megafilter_sample.json
